@@ -73,12 +73,6 @@ plt.show()
 
 ## Output:
 <img width="780" height="842" alt="Screenshot 2026-08-06 111744" src="https://github.com/user-attachments/assets/54805d53-eb39-4765-8823-671d59440e5a" />
-<img width="692" height="302" alt="Screenshot 2026-08-06 111752" src="https://github.com/user-attachments/assets/3b5aa48b-f7ea-4242-8797-7afe1de00406" />
-<img width="212" height="117" alt="Screenshot 2026-08-06 111758" src="https://github.com/user-attachments/assets/63bc7907-3915-472f-b348-55fdb71cc3f0" />
-<img width="398" height="28" alt="Screenshot 2026-08-06 111801" src="https://github.com/user-attachments/assets/c05c75cb-cc99-47fd-9f09-22e87f1d5ae4" />
-<img width="632" height="498" alt="Screenshot 2026-08-06 111805" src="https://github.com/user-attachments/assets/5719939c-03ef-49c1-bd74-63762ad5fa67" />
-<img width="597" height="590" alt="Screenshot 2026-08-06 111811" src="https://github.com/user-attachments/assets/b42561f4-4666-45f0-9c87-5199708fdb63" />
-<img width="597" height="590" alt="Screenshot 2026-08-06 111811" src="https://github.com/user-attachments/assets/0b6c9abf-29ef-4e6f-a24c-c88a6a3bd98b" />
 
 ## Result:
 Thus, the program to implement the prediction of the Iris species using SGD Classifier is written and verified using Python programming.
